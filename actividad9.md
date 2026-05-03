@@ -88,7 +88,7 @@ Se verificó en DBeaver que todos los datos faker se insertaron correctamente en
 ![datosfaker_tution](./img/datosfaker_tution.png)
 ---
 
-## 8. Pruebas HTTP Client
+## 8. Pruebas HTTP Client y Creacion de cada uno de los archivos http
 
 Se probaron todos los endpoints de la API REST utilizando el plugin REST Client de VS Code. Se verificó que cada operación CRUD funcionara correctamente para todas las tablas.
 
