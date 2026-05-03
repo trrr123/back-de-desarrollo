@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/enrollments
 ###
 
 ### Obtener matricula por ID
-GET {{baseUrl}}/api/enrollments/1
+GET {{baseUrl}}/api/enrollments/17
 
 ###
 
@@ -15,8 +15,8 @@ POST {{baseUrl}}/api/enrollments
 Content-Type: application/json
 
 {
-  "student_id": 9,
-  "group_id": 1,
+  "student_id": 17,
+  "group_id": 11,
   "enrollment_date": "2025-01-20",
   "subtotal": 800000,
   "tax": 152000,
@@ -27,7 +27,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar matricula
-PUT {{baseUrl}}/api/enrollments/1
+PUT {{baseUrl}}/api/enrollments/17
 Content-Type: application/json
 
 {
@@ -37,12 +37,12 @@ Content-Type: application/json
 ###
 
 ### Eliminar matricula fisicamente
-DELETE {{baseUrl}}/api/enrollments/1
+DELETE {{baseUrl}}/api/enrollments/17
 
 ###
 
 ### Eliminar matricula logicamente
-PUT {{baseUrl}}/api/enrollments/1
+PUT {{baseUrl}}/api/enrollments/17
 Content-Type: application/json
 
 {

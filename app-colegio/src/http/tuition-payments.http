@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/tuition-payments
 ###
 
 ### Obtener pago por ID
-GET {{baseUrl}}/api/tuition-payments/1
+GET {{baseUrl}}/api/tuition-payments/17
 
 ###
 
@@ -15,7 +15,7 @@ POST {{baseUrl}}/api/tuition-payments
 Content-Type: application/json
 
 {
-  "enrollment_id": 1,
+  "enrollment_id": 17,
   "reference": "REF123456789",
   "method": "Efectivo",
   "amount": 952000,
@@ -29,7 +29,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar pago
-PUT {{baseUrl}}/api/tuition-payments/1
+PUT {{baseUrl}}/api/tuition-payments/17
 Content-Type: application/json
 
 {
@@ -40,12 +40,12 @@ Content-Type: application/json
 ###
 
 ### Eliminar pago fisicamente
-DELETE {{baseUrl}}/api/tuition-payments/1
+DELETE {{baseUrl}}/api/tuition-payments/17
 
 ###
 
 ### Eliminar pago logicamente
-PUT {{baseUrl}}/api/tuition-payments/1
+PUT {{baseUrl}}/api/tuition-payments/17
 Content-Type: application/json
 
 {

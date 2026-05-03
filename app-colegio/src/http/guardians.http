@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/guardians
 ###
 
 ### Obtener acudiente por ID
-GET {{baseUrl}}/api/guardians/1
+GET {{baseUrl}}/api/guardians/27
 
 ###
 
@@ -15,7 +15,7 @@ POST {{baseUrl}}/api/guardians
 Content-Type: application/json
 
 {
-  "student_id": 9,
+  "student_id": 17,
   "doc_type": "CC",
   "doc_number": "1111111111",
   "first_name": "Maria",
@@ -29,7 +29,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar acudiente
-PUT {{baseUrl}}/api/guardians/1
+PUT {{baseUrl}}/api/guardians/27
 Content-Type: application/json
 
 {
@@ -40,12 +40,12 @@ Content-Type: application/json
 ###
 
 ### Eliminar acudiente fisicamente
-DELETE {{baseUrl}}/api/guardians/1
+DELETE {{baseUrl}}/api/guardians/27
 
 ###
 
 ### Eliminar acudiente logicamente
-PUT {{baseUrl}}/api/guardians/1
+PUT {{baseUrl}}/api/guardians/27
 Content-Type: application/json
 
 {

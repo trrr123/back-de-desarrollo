@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/grades
 ###
 
 ### Obtener calificacion por ID
-GET {{baseUrl}}/api/grades/1
+GET {{baseUrl}}/api/grades/33
 
 ###
 
@@ -15,8 +15,8 @@ POST {{baseUrl}}/api/grades
 Content-Type: application/json
 
 {
-  "enrollment_id": 1,
-  "course_id": 1,
+  "enrollment_id": 17,
+  "course_id": 29,
   "period": "P1",
   "score": 8.5,
   "comments": "Buen desempeno",
@@ -26,7 +26,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar calificacion
-PUT {{baseUrl}}/api/grades/1
+PUT {{baseUrl}}/api/grades/33
 Content-Type: application/json
 
 {
@@ -38,12 +38,12 @@ Content-Type: application/json
 ###
 
 ### Eliminar calificacion fisicamente
-DELETE {{baseUrl}}/api/grades/1
+DELETE {{baseUrl}}/api/grades/33
 
 ###
 
 ### Eliminar calificacion logicamente
-PUT {{baseUrl}}/api/grades/1
+PUT {{baseUrl}}/api/grades/33
 Content-Type: application/json
 
 {

@@ -5,8 +5,8 @@ POST {{baseUrl}}/api/register
 Content-Type: application/json
 
 {
-  "username": "admin",
-  "email": "admin@colegio.com",
+  "username": "admin2",
+  "email": "admin2@colegio.com",
   "password": "12345678",
   "is_active": "ACTIVE",
   "avatar": "avatar.jpg"

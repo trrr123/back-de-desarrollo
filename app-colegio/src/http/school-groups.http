@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/school-groups
 ###
 
 ### Obtener grupo por ID
-GET {{baseUrl}}/api/school-groups/1
+GET {{baseUrl}}/api/school-groups/11
 
 ###
 
@@ -24,7 +24,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar grupo
-PUT {{baseUrl}}/api/school-groups/1
+PUT {{baseUrl}}/api/school-groups/11
 Content-Type: application/json
 
 {
@@ -35,12 +35,12 @@ Content-Type: application/json
 ###
 
 ### Eliminar grupo fisicamente
-DELETE {{baseUrl}}/api/school-groups/1
+DELETE {{baseUrl}}/api/school-groups/11
 
 ###
 
 ### Eliminar grupo logicamente
-PUT {{baseUrl}}/api/school-groups/1
+PUT {{baseUrl}}/api/school-groups/11
 Content-Type: application/json
 
 {

@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/attendances
 ###
 
 ### Obtener asistencia por ID
-GET {{baseUrl}}/api/attendances/1
+GET {{baseUrl}}/api/attendances/49
 
 ###
 
@@ -15,8 +15,8 @@ POST {{baseUrl}}/api/attendances
 Content-Type: application/json
 
 {
-  "enrollment_id": 1,
-  "course_id": 1,
+  "enrollment_id": 17,
+  "course_id": 29,
   "attend_date": "2025-03-01",
   "state": "present",
   "note": "Asistio puntual"
@@ -25,7 +25,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar asistencia
-PUT {{baseUrl}}/api/attendances/1
+PUT {{baseUrl}}/api/attendances/49
 Content-Type: application/json
 
 {
@@ -36,4 +36,4 @@ Content-Type: application/json
 ###
 
 ### Eliminar asistencia fisicamente
-DELETE {{baseUrl}}/api/attendances/1
+DELETE {{baseUrl}}/api/attendances/49

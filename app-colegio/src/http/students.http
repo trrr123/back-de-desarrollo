@@ -19,11 +19,11 @@ Content-Type: application/json
 
 {
   "doc_type": "CC",
-  "doc_number": "1234567890",
+  "doc_number": "9999999999",
   "first_name": "Juan",
   "last_name": "Pérez",
   "phone": "3001234567",
-  "email": "juan.perez@test.com",
+  "email": "juan.nuevo@test.com",
   "status": "active"
 }
 
