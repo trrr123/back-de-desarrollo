@@ -6,7 +6,7 @@ GET {{baseUrl}}/api/attendances
 ###
 
 ### Obtener asistencia por ID
-GET {{baseUrl}}/api/attendances/49
+GET {{baseUrl}}/api/attendances/50
 
 ###
 
@@ -25,7 +25,7 @@ Content-Type: application/json
 ###
 
 ### Actualizar asistencia
-PUT {{baseUrl}}/api/attendances/49
+PUT {{baseUrl}}/api/attendances/77
 Content-Type: application/json
 
 {

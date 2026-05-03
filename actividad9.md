@@ -86,3 +86,79 @@ Se verificó en DBeaver que todos los datos faker se insertaron correctamente en
 ![datosfaker_attendances](./img/datosfaker_attendances.png)
 ![datosfaker_grades](./img/datosfaker_grades.png)
 ![datosfaker_tution](./img/datosfaker_tution.png)
+---
+
+## 8. Pruebas HTTP Client
+
+Se probaron todos los endpoints de la API REST utilizando el plugin REST Client de VS Code. Se verificó que cada operación CRUD funcionara correctamente para todas las tablas.
+
+### Students
+![http_students_getall](./img/http_students_getall.png)
+![http_students_getbyid](./img/http_students_getbyid.png)
+![http_students_post](./img/http_students_post.png)
+![http_students_put](./img/http_students_put.png)
+![http_students_delete](./img/http_students_delete.png)
+![http_students_softdelete](./img/http_students_softdelete.png)
+
+### Guardians
+![http_guardians_getall](./img/http_guardians_getall.png)
+![http_guardians_getbyid](./img/http_guardians_getbyid.png)
+![http_guardians_post](./img/http_guardians_post.png)
+![http_guardians_put](./img/http_guardians_put.png)
+![http_guardians_delete](./img/http_guardians_delete.png)
+![http_guardians_softdelete](./img/http_guardians_softdelete.png)
+
+### School Groups
+![http_schoolgroups_getall](./img/http_schoolgroups_getall.png)
+![http_schoolgroups_getbyid](./img/http_schoolgroups_getbyid.png)
+![http_schoolgroups_post](./img/http_schoolgroups_post.png)
+![http_schoolgroups_put](./img/http_schoolgroups_put.png)
+![http_schoolgroups_delete](./img/http_schoolgroups_delete.png)
+![http_schoolgroups_softdelete](./img/http_schoolgroups_softdelete.png)
+
+### Courses
+![http_courses_getall](./img/http_courses_getall.png)
+![http_courses_getbyid](./img/http_courses_getbyid.png)
+![http_courses_post](./img/http_courses_post.png)
+![http_courses_put](./img/http_courses_put.png)
+![http_courses_delete](./img/http_courses_delete.png)
+![http_courses_softdelete](./img/http_courses_softdelete.png)
+
+### Enrollments
+![http_enrollments_getall](./img/http_enrollments_getall.png)
+![http_enrollments_getbyid](./img/http_enrollments_getbyid.png)
+![http_enrollments_post](./img/http_enrollments_post.png)
+![http_enrollments_put](./img/http_enrollments_put.png)
+![http_enrollments_delete](./img/http_enrollments_delete.png)
+![http_enrollments_softdelete](./img/http_enrollments_softdelete.png)
+
+### Attendances
+![http_attendances_getall](./img/http_attendances_getall.png)
+![http_attendances_getbyid](./img/http_attendances_getbyid.png)
+![http_attendances_post](./img/http_attendances_post.png)
+![http_attendances_put](./img/http_attendances_put.png)
+![http_attendances_delete](./img/http_attendances_delete.png)
+![dbeaver_attendances](./img/creardbeaver_attendaces.png)
+
+### Grades
+![http_grades_getall](./img/http_grades_getall.png)
+![http_grades_getbyid](./img/http_grades_getbyid.png)
+![http_grades_post](./img/http_grades_post.png)
+![http_grades_put](./img/http_grades_put.png)
+![http_grades_delete](./img/http_grades_delete.png)
+![http_grades_softdelete](./img/http_grades_softdelete.png)
+![dbeaver_grades](./img/creargrade_dbeaver.png)
+
+### Tuition Payments
+![http_tuitionpayments_getall](./img/http_tuitionpayments_getall.png)
+![http_tuitionpayments_getbyid](./img/http_tuitionpayments_getbyid.png)
+![http_tuitionpayments_post](./img/http_tuitionpayments_post.png)
+![http_tuitionpayments_put](./img/http_tuitionpayments_put.png)
+![http_tuitionpayments_delete](./img/http_tuitionpayments_delete.png)
+![http_tuitionpayments_softdelete](./img/http_tuitionpayments_softdelete.png)
+![dbeaver_tuitionpayments](./img/crearpago_dbeaver.png)
+
+### Autenticación
+![http_auth_register](./img/http_auth_register.png)
+![http_auth_login](./img/http_auth_login.png)
+![dbeaver_users](./img/crearuserdbeaver.png)
