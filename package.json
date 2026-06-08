@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@primeuix/themes": "^2.0.3",
+    "@tailwindcss/postcss": "^4.3.0",
+    "postcss": "^8.5.15",
+    "primeng": "^21.1.9",
+    "tailwindcss": "^4.3.0"
+  }
+}
